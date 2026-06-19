@@ -1,0 +1,61 @@
+{
+  "name": "EmergencyAlert",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "weather",
+        "fire",
+        "flood",
+        "earthquake",
+        "power_outage",
+        "water_contamination",
+        "gas_leak",
+        "civil",
+        "other"
+      ]
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "advisory",
+        "watch",
+        "warning",
+        "emergency"
+      ]
+    },
+    "message": {
+      "type": "string"
+    },
+    "affected_areas": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "expired",
+        "cancelled"
+      ],
+      "default": "active"
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "title",
+    "type",
+    "severity",
+    "message"
+  ]
+}

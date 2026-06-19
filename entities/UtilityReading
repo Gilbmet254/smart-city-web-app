@@ -1,0 +1,51 @@
+{
+  "name": "UtilityReading",
+  "type": "object",
+  "properties": {
+    "utility_type": {
+      "type": "string",
+      "enum": [
+        "electricity",
+        "water",
+        "gas",
+        "internet"
+      ]
+    },
+    "district": {
+      "type": "string"
+    },
+    "consumption": {
+      "type": "number",
+      "description": "Current consumption value"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "capacity": {
+      "type": "number",
+      "description": "Maximum capacity"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "warning",
+        "critical",
+        "offline"
+      ],
+      "default": "normal"
+    },
+    "reading_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "cost_per_unit": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "utility_type",
+    "district",
+    "consumption"
+  ]
+}

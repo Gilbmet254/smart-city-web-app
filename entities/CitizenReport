@@ -1,0 +1,71 @@
+{
+  "name": "CitizenReport",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "pothole",
+        "streetlight",
+        "water_leak",
+        "noise",
+        "illegal_dumping",
+        "graffiti",
+        "tree_hazard",
+        "sidewalk_damage",
+        "other"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "urgent"
+      ],
+      "default": "medium"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "submitted",
+        "under_review",
+        "in_progress",
+        "resolved",
+        "closed"
+      ],
+      "default": "submitted"
+    },
+    "photo_url": {
+      "type": "string"
+    },
+    "reporter_name": {
+      "type": "string"
+    },
+    "reporter_email": {
+      "type": "string"
+    },
+    "assigned_department": {
+      "type": "string"
+    },
+    "resolution_notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "title",
+    "category",
+    "description",
+    "location"
+  ]
+}

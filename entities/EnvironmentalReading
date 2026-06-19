@@ -1,0 +1,41 @@
+{
+  "name": "EnvironmentalReading",
+  "type": "object",
+  "properties": {
+    "station_name": {
+      "type": "string"
+    },
+    "district": {
+      "type": "string"
+    },
+    "aqi": {
+      "type": "number",
+      "description": "Air Quality Index"
+    },
+    "temperature": {
+      "type": "number"
+    },
+    "humidity": {
+      "type": "number"
+    },
+    "noise_level": {
+      "type": "number",
+      "description": "Decibels"
+    },
+    "pm25": {
+      "type": "number"
+    },
+    "pm10": {
+      "type": "number"
+    },
+    "reading_date": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "station_name",
+    "district",
+    "aqi"
+  ]
+}

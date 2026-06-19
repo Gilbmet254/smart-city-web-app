@@ -1,0 +1,64 @@
+{
+  "name": "WasteRoute",
+  "type": "object",
+  "properties": {
+    "route_name": {
+      "type": "string"
+    },
+    "zone": {
+      "type": "string",
+      "enum": [
+        "north",
+        "south",
+        "east",
+        "west",
+        "central"
+      ]
+    },
+    "waste_type": {
+      "type": "string",
+      "enum": [
+        "general",
+        "recycling",
+        "organic",
+        "hazardous"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "scheduled",
+        "in_progress",
+        "completed",
+        "delayed"
+      ],
+      "default": "scheduled"
+    },
+    "scheduled_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "bins_collected": {
+      "type": "number",
+      "default": 0
+    },
+    "total_bins": {
+      "type": "number"
+    },
+    "driver_name": {
+      "type": "string"
+    },
+    "vehicle_id": {
+      "type": "string"
+    },
+    "fill_level_avg": {
+      "type": "number",
+      "description": "Average fill level percentage"
+    }
+  },
+  "required": [
+    "route_name",
+    "zone",
+    "waste_type"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Infrastructure",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "bridge",
+        "road",
+        "building",
+        "water_main",
+        "power_line",
+        "sewer",
+        "traffic_signal",
+        "park"
+      ]
+    },
+    "district": {
+      "type": "string"
+    },
+    "condition": {
+      "type": "string",
+      "enum": [
+        "excellent",
+        "good",
+        "fair",
+        "poor",
+        "critical"
+      ]
+    },
+    "last_inspection": {
+      "type": "string",
+      "format": "date"
+    },
+    "next_maintenance": {
+      "type": "string",
+      "format": "date"
+    },
+    "age_years": {
+      "type": "number"
+    },
+    "maintenance_cost": {
+      "type": "number"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "type",
+    "district",
+    "condition"
+  ]
+}

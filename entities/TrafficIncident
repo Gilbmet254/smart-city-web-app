@@ -1,0 +1,62 @@
+{
+  "name": "TrafficIncident",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Brief title of the incident"
+    },
+    "location": {
+      "type": "string",
+      "description": "Street or intersection location"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "accident",
+        "congestion",
+        "road_work",
+        "signal_malfunction",
+        "flooding",
+        "other"
+      ]
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "responding",
+        "resolved"
+      ],
+      "default": "active"
+    },
+    "description": {
+      "type": "string"
+    },
+    "latitude": {
+      "type": "number"
+    },
+    "longitude": {
+      "type": "number"
+    },
+    "estimated_clearance": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "title",
+    "location",
+    "type",
+    "severity"
+  ]
+}
